@@ -1,0 +1,7 @@
+{
+  "type": "general",
+  "appCode": "gomoku-react",
+  "appName": "五子棋对弈",
+  "appDescription": "基于 React 开发的五子棋双人对弈游戏",
+  "createdAt": "2026-12-14T06:00:15.761845Z"
+}
